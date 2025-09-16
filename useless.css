@@ -1,0 +1,129 @@
+body{
+    margin:none;
+    background: linear-gradient(160deg,#2AF598,#22E4AC,#1BD7BB,#14C9CB, #0FBED8, #08B3E5);
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center; 
+    align-items: center;
+    font-family: 'Roboto', Arial;
+    
+}
+
+.header{
+   font-size: 70px;
+}
+
+.homepage-btn{
+    border:none;
+    border-radius:15px;
+    color:rgb(178, 247, 247);
+    background-color:darkcyan;
+    margin-left: 10px;
+    margin-right: 10px;
+    height: 40px;
+    width: 120px;
+    transition:opacity 0.15s;
+    font-family: 'Roboto', Arial;
+}
+.back-btn{
+    border:none;
+    border-radius:15px;
+    color:rgb(178, 247, 247);
+    background-color:darkcyan;
+    margin-left: 10px;
+    margin-right: 10px;
+    height: 40px;
+    width: 120px;
+    transition:opacity 0.15s;
+    position:absolute;
+    top:20px;
+    left:20px;
+    font-family: 'Roboto', Arial;
+}
+
+.home-buttons{
+    display:grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    
+}
+
+button:hover{
+    opacity:0.75;
+
+
+}
+.name{
+    display: inline;
+    font-size:30px;
+}
+.searchbar{
+    margin-left:400px;
+    display:inline;
+    height: 40px;
+    width:300px;
+    border:none;
+    background-color: #81e2e4;
+    border-radius: 5px;
+
+}
+.top-bar{
+    position:fixed;
+    top:0px;
+    left:0px;
+    right:0px;
+    bottom: 620px;;
+    background-color:#0FBED8;
+    display:flex;
+    align-items:center;
+    border:solid;
+    border-top: none;
+    border-left: none;
+    border-right:none;
+    border-bottom-width: 10px;
+    border-color:#1BD7BB;
+
+    
+}
+
+.htb-header-1{
+    position:absolute;
+    top:70px;
+    font-size: 70px;
+}
+
+.htb-header-2{
+    position:absolute;
+    top:170px;
+} 
+
+p{
+    font-size: 30px;
+    font-family: 'Roboto', Arial;
+    margin:none;
+}
+
+.con1{
+    position:absolute;
+    top:230px;
+}
+
+.soon-btns{
+    display:grid;
+    grid-template-columns: 1fr;
+}
+
+.soon-btn{
+    border:none;
+    border-radius:15px;
+    color:rgb(178, 247, 247);
+    background-color:darkcyan;
+    margin-top:10px;
+    margin-left: 10px;
+    margin-right: 10px;
+    height: 40px;
+    width: 540px;
+    transition:opacity 0.15s;
+    font-family: 'Roboto', Arial;
+    
+}
